@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/Jsoto226/Jackie-Soto-SBA-6-Typescript-and-Advanced-Javascript#readme",
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.2"
   }
 }
