@@ -20,5 +20,16 @@ API Endpoint: https://dummyjson.com/products?limit=3
 The DummyJSON API returns an object containing an array called `products`. Each object inside the array represents an individual product and contains properties such as `title`, `price`, and `category`.
 
 ## Project Plan
+1. I will create a `product` class that contains the propeties `id`, `title`, `price`, `discountPercentage`, and `category`. I will include two methods, `displayDetails()` to display the products information and `getPricedWithDiscount()` to return the products price after applying the discount.
+2. Creating a `calculateDiscount()` function that uses the products original price and discount percentage to calculate the dollar amount of the customer with save.
+
+3. Create a `calculateTax()` function that uses the products category to determine which tax rate to apply. Groceries will be taxed at a 3% rate, while all other products will be tax with a 4.75%. The function is requiered to return the dollar amount of tax.
+
+4. Developing an API service thats uses `async/await` to retrieve three products from the DummyJSON API. Using the query parameter `?limit=3` to limit the number of products returned.
+
+5. Implementing error handling using `try/catch` to manage errors that may occur when retrieving product information. Also create a custom error class to provide meaningful error messages and prevent the application from crashing unexpectedly. 
+
+
+
 
 ## Installation and Usage
