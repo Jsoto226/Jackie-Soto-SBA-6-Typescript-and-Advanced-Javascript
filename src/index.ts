@@ -1,5 +1,7 @@
 import { Product } from "./models/Product.js";
 import { calculateDiscount } from "./utils/discountCalculator.js";
+import { calculateTax } from "./utils/taxCalculator.js";
+
 
 console.log("SBA 6 is running!");
 
@@ -9,4 +11,7 @@ product1.displayDetails();
 
 console.log("Discount amount:", calculateDiscount(100, 20));
 
-console.log("Discounted price:", product1.getPriceWithDiscount());
+console.log("Discounted price:", product1.getPriceWithDiscount().toFixed(2));
+
+console.log("Grocery tax:", calculateTax(100, "groceries"));
+console.log("Beauty tax:", calculateTax(100, "beauty"));
