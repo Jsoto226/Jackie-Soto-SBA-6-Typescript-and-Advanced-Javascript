@@ -8,3 +8,5 @@ const product1 = new Product(1, "Mascara", 9.99, 10.48, "beauty");
 product1.displayDetails();
 
 console.log("Discount amount:", calculateDiscount(100, 20));
+
+console.log("Discounted price:", product1.getPriceWithDiscount());

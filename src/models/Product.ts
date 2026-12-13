@@ -1,3 +1,5 @@
+import { calculateDiscount } from "../utils/discountCalculator.js";
+
 export class Product {
   id: number;
   title: string;
@@ -26,6 +28,12 @@ export class Product {
     console.log("Product Price:", this.price);
     console.log("Product Discount Percentage:", this.discountPercentage);
     console.log("Category:", this.category);
+
+ }
+
+ getPriceWithDiscount(): number {
+  const discount = calculateDiscount (this.price, this.discountPercentage);
+  return this.price - discount;
 
  }
 }
