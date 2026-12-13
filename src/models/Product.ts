@@ -17,5 +17,15 @@ export class Product {
     this.price = price;
     this.discountPercentage = discountPercentage;
     this.category = category;
-  }
+ }
+
+ displayDetails(): void {
+
+    console.log("Product ID:", this.id);
+    console.log("Product Name:", this.title);
+    console.log("Product Price:", this.price);
+    console.log("Product Discount Percentage:", this.discountPercentage);
+    console.log("Category:", this.category);
+
+ }
 }
