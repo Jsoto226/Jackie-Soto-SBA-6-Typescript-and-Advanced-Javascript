@@ -29,6 +29,10 @@ The DummyJSON API returns an object containing an array called `products`. Each 
 
 5. Implementing error handling using `try/catch` to manage errors that may occur when retrieving product information. Also create a custom error class to provide meaningful error messages and prevent the application from crashing unexpectedly. 
 
+6. Use of `index.ts` will be accessable as the main entry point of the application. Retrieving product information from the API, create instances of the `Product` class, calculate discounts and taxes, as well display the results in the console.
+
+7. I will test the application by running `npx tsc` to compile the TypeScript files and `node dist/index.js to execute the JavaScript files. Verifyinh the discounds and taxes are calculated corretly, and application handles said errors accordingly.
+
 
 
 
