@@ -19,6 +19,7 @@ console.log("Beauty tax:", calculateTax(100, "beauty"));
 
 try {
   const products = await fetchProducts();
+
 for (const item of products) {
     // console.log(item.title);
     const product = new Product(
@@ -28,7 +29,17 @@ for (const item of products) {
         item.discountPercentage,
         item.category
     );
+
     product.displayDetails();
+
+const discountedPrice = product.getPriceWithDiscount();
+const tax = calculateTax(discountedPrice, product1.category);
+const finalPrice = discountedPrice + tax;
+
+console.log("Discounted Price:", discountedPrice.toFixed(2));
+console.log("Tax:", tax.toFixed(2));
+console.log("Final Price:", finalPrice.toFixed(2));
+console.log("-------------------");
 }
 
 //   console.log(products);
