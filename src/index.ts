@@ -19,7 +19,19 @@ console.log("Beauty tax:", calculateTax(100, "beauty"));
 
 try {
   const products = await fetchProducts();
-  console.log(products);
+for (const item of products) {
+    // console.log(item.title);
+    const product = new Product(
+        item.id,
+        item.title,
+        item.price,
+        item.discountPercentage,
+        item.category
+    );
+    product.displayDetails();
+}
+
+//   console.log(products);
   // } catch (error) {
 } catch (error) {
   if (error instanceof APIError) {
