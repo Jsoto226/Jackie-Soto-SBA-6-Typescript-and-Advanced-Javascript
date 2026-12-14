@@ -1,8 +1,7 @@
 import { Product } from "./models/Product.js";
 import { calculateTax } from "./utils/taxCalculator.js";
 import { fetchProducts } from "./services/apiService.js";
-import { APIError } from "./utils/errorHandler.js";
-
+import { handleError } from "./utils/errorHandler.js";
 console.log("SBA 6 is running!");
 
 try {
@@ -35,11 +34,5 @@ try {
     console.log("-------------------");
   }
 } catch (error) {
-  // Handles API errors and unexpected errors by displaying
-  // meaningful messages in the console.
-  if (error instanceof APIError) {
-    console.error("API Error:", error.message);
-  } else {
-    console.error("An unexpected error occured:", error);
-  }
+  handleError(error);
 }
