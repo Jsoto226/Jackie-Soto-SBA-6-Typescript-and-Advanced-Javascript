@@ -2,7 +2,7 @@ import { Product } from "./models/Product.js";
 import { calculateDiscount } from "./utils/discountCalculator.js";
 import { calculateTax } from "./utils/taxCalculator.js";
 import { fetchProducts } from "./services/apiService.js";
-
+import { APIError } from "./utils/errorHandler.js";
 
 console.log("SBA 6 is running!");
 
@@ -17,5 +17,14 @@ console.log("Discounted price:", product1.getPriceWithDiscount().toFixed(2));
 console.log("Grocery tax:", calculateTax(100, "groceries"));
 console.log("Beauty tax:", calculateTax(100, "beauty"));
 
-const products = await fetchProducts();
-console.log(products);
+try {
+  const products = await fetchProducts();
+  console.log(products);
+  // } catch (error) {
+} catch (error) {
+  if (error instanceof APIError) {
+    console.error("API Error:", error.message);
+  } else {
+    console.error("An unexpected error occured:", error);
+  }
+}
