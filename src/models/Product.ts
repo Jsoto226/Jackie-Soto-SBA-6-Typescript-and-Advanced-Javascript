@@ -1,5 +1,6 @@
+// The Product class represents an invidivual product and stores
+// its ID, name, price, discount percentage, the category.
 import { calculateDiscount } from "../utils/discountCalculator.js";
-
 export class Product {
   id: number;
   title: string;
@@ -7,7 +8,8 @@ export class Product {
   discountPercentage: number;
   category: string;
 
-  constructor(
+// The constructor assigns the provided values to each new product.
+constructor(
     id: number,
     title: string,
     price: number,
@@ -19,21 +21,21 @@ export class Product {
     this.price = price;
     this.discountPercentage = discountPercentage;
     this.category = category;
- }
-
- displayDetails(): void {
-
+  }
+//  Displays the product's details in the console
+  displayDetails(): void {
     console.log("Product ID:", this.id);
     console.log("Product Name:", this.title);
     console.log("Product Price:", this.price);
     console.log("Product Discount Percentage:", this.discountPercentage);
     console.log("Category:", this.category);
+  }
 
- }
-
- getPriceWithDiscount(): number {
-  const discount = calculateDiscount (this.price, this.discountPercentage);
-  return this.price - discount;
-
- }
+  // Calculates the discount amount and subtracts it
+  // from the original price to return the discounted price.
+  getPriceWithDiscount(): number {
+    // How the discounted price is calculated
+    const discount = calculateDiscount(this.price, this.discountPercentage);
+    return this.price - discount;
+  }
 }

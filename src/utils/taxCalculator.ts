@@ -1,3 +1,7 @@
+// Calculates tax based on the product's category.
+// Groceries are taxed at 3%, while all the other products
+// are taxed at 4.75%
+
 export function calculateTax(
 price: number,
 category: string,
